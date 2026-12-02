@@ -11,7 +11,7 @@ annotation {
     "Icon" : IconNamespace::BLOB_DATA,
     "Feature Type Description" : "Extrude selected sketch regions into separate new solid bodies."
 }
-export const extrudeIndividualPlus = defineFeature(function(context is Context, id is Id, definition is map)
+export const extrudeEach = defineFeature(function(context is Context, id is Id, definition is map)
     precondition
     {
         annotation {
@@ -22,9 +22,9 @@ export const extrudeIndividualPlus = defineFeature(function(context is Context, 
         }
         definition.entities is Query;
 
-        extrudeIndividualPlusEndPredicate(definition);
-        extrudeIndividualPlusDirectionPredicate(definition);
-        extrudeIndividualPlusStartOffsetPredicate(definition);
+        extrudeEachEndPredicate(definition);
+        extrudeEachDirectionPredicate(definition);
+        extrudeEachStartOffsetPredicate(definition);
 
         if (definition.endBound == BoundingType.BLIND || definition.endBound == BoundingType.THROUGH_ALL)
         {
@@ -61,7 +61,7 @@ export const extrudeIndividualPlus = defineFeature(function(context is Context, 
                                  "UIHint" : UIHint.OPPOSITE_DIRECTION, "Default" : true }
                     definition.secondDirectionOppositeDirection is boolean;
 
-                    extrudeIndividualPlusSecondBoundsPredicate(definition);
+                    extrudeEachSecondBoundsPredicate(definition);
 
                     if ((definition.secondDirectionOppositeDirection && !definition.oppositeDirection) ||
                         (!definition.secondDirectionOppositeDirection && definition.oppositeDirection))
@@ -136,7 +136,7 @@ export const extrudeIndividualPlus = defineFeature(function(context is Context, 
     });
 
 /** Standard Extrude's end selector, direction toggle, and bounds. */
-predicate extrudeIndividualPlusEndPredicate(definition is map)
+predicate extrudeEachEndPredicate(definition is map)
 {
     annotation { "Name" : "End type", "UIHint" : UIHint.REMEMBER_PREVIOUS_VALUE }
     definition.endBound is BoundingType;
@@ -148,7 +148,7 @@ predicate extrudeIndividualPlusEndPredicate(definition is map)
 }
 
 /** Standard Extrude's second-direction bounds, without field tolerancing. */
-predicate extrudeIndividualPlusSecondBoundsPredicate(definition is map)
+predicate extrudeEachSecondBoundsPredicate(definition is map)
 {
     if (definition.secondDirectionBound == BoundingType.BLIND)
     {
@@ -201,7 +201,7 @@ predicate extrudeIndividualPlusSecondBoundsPredicate(definition is map)
 }
 
 /** Standard Extrude's optional starting offset. */
-predicate extrudeIndividualPlusStartOffsetPredicate(definition is map)
+predicate extrudeEachStartOffsetPredicate(definition is map)
 {
     annotation { "Name" : "Starting offset" }
     definition.startOffset is boolean;
@@ -239,7 +239,7 @@ predicate extrudeIndividualPlusStartOffsetPredicate(definition is map)
 }
 
 /** Standard Extrude's optional direction reference. */
-predicate extrudeIndividualPlusDirectionPredicate(definition is map)
+predicate extrudeEachDirectionPredicate(definition is map)
 {
     annotation { "Name" : "Direction" }
     definition.hasExtrudeDirection is boolean;
