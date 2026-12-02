@@ -1,0 +1,22 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="rKbT1gztOjTZLeWUA7hS">
+    <mxGraphModel dx="2438" dy="1478" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rLM8Om5Alg7NwQNXf34Z-25" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;fillColor=light-dark(#FFFFFF,#666666);strokeColor=light-dark(#000000,#000000);strokeWidth=20;container=0;" value="" vertex="1">
+          <mxGeometry height="160" width="150" x="450" y="768" as="geometry" />
+        </mxCell>
+        <mxCell id="rLM8Om5Alg7NwQNXf34Z-26" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;fillColor=light-dark(#FFFFFF,#999999);strokeColor=light-dark(#000000,#000000);strokeWidth=20;container=0;" value="" vertex="1">
+          <mxGeometry height="160" width="150" x="375" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="rLM8Om5Alg7NwQNXf34Z-21" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;fillColor=light-dark(#FFFFFF,#999999);strokeColor=light-dark(#000000,#000000);strokeWidth=20;container=0;" value="" vertex="1">
+          <mxGeometry height="160" width="150" x="525" y="804" as="geometry" />
+        </mxCell>
+        <mxCell id="rLM8Om5Alg7NwQNXf34Z-22" parent="1" style="html=1;whiteSpace=wrap;shape=isoCube2;backgroundOutline=1;isoAngle=15;fillColor=light-dark(#FFFFFF,#666666);strokeColor=light-dark(#000000,#000000);strokeWidth=20;container=0;" value="" vertex="1">
+          <mxGeometry height="160" width="150" x="450" y="840" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
