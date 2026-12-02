@@ -7,7 +7,7 @@ IconNamespace::import(path : "37f842dc7b2b915a863a471e/046f08d92b14fe339344e2a7/
 
 // Inspired by Extrude Individual by Julia Schatz.
 annotation {
-    "Feature Type Name" : "Extrude Individual Plus",
+    "Feature Type Name" : "Extrude Each",
     "Icon" : IconNamespace::BLOB_DATA,
     "Feature Type Description" : "Extrude selected sketch regions into separate new solid bodies."
 }
