@@ -116,7 +116,7 @@ export const extrudeEach = defineFeature(function(context is Context, id is Id, 
             {
                 extrude(context, extrudeId, extrudeDefinition);
             }
-            catch (extrudeError)
+            catch
             {
                 failedExtrudeCount += 1;
             }
